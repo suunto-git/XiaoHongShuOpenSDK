@@ -1,0 +1,4 @@
+framework module XiaoHongShuOpenSDK {
+  umbrella header "XiaoHongShuOpenSDK.h"
+  export *
+}
